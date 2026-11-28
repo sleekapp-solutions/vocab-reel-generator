@@ -17,5 +17,12 @@
     "direction": "english",
     "source": "trial",
     "presentation": "daily-series-v1"
+  },
+  "2026-11-28:arabic": {
+    "url": "https://www.youtube.com/shorts/gGWKwPl0L-M",
+    "published_at": "2026-11-28T21:06:40.986602+00:00",
+    "direction": "arabic",
+    "source": "trial",
+    "presentation": "daily-series-v1"
   }
 }
