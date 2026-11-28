@@ -10,5 +10,12 @@
     "published_at": "2026-11-27T22:09:20.272830+00:00",
     "direction": "arabic",
     "source": "trial"
+  },
+  "2026-11-28:english": {
+    "url": "https://www.youtube.com/shorts/4Hi4mrCtE_E",
+    "published_at": "2026-11-28T17:30:15.613078+00:00",
+    "direction": "english",
+    "source": "trial",
+    "presentation": "daily-series-v1"
   }
 }
