@@ -31,5 +31,12 @@
     "direction": "english",
     "source": "trial",
     "presentation": "daily-series-v1"
+  },
+  "2026-11-29:arabic": {
+    "url": "https://www.youtube.com/shorts/i6BeAz3EDdI",
+    "published_at": "2026-11-29T21:23:19.487020+00:00",
+    "direction": "arabic",
+    "source": "trial",
+    "presentation": "daily-series-v1"
   }
 }
