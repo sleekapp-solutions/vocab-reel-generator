@@ -66,5 +66,12 @@
     "direction": "arabic",
     "source": "trial",
     "presentation": "daily-series-v1"
+  },
+  "2026-12-03:english": {
+    "url": "https://www.youtube.com/shorts/e024Wv5-Jgg",
+    "published_at": "2026-12-03T11:28:22.418403+00:00",
+    "direction": "english",
+    "source": "trial",
+    "presentation": "daily-series-v1"
   }
 }
