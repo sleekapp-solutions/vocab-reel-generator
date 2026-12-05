@@ -101,5 +101,12 @@
     "direction": "english",
     "source": "trial",
     "presentation": "daily-series-v1"
+  },
+  "2026-12-05:arabic": {
+    "url": "https://www.youtube.com/shorts/Pws-4VutBQc",
+    "published_at": "2026-12-05T21:21:42.937462+00:00",
+    "direction": "arabic",
+    "source": "trial",
+    "presentation": "daily-series-v1"
   }
 }
