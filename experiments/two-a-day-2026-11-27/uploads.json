@@ -94,5 +94,12 @@
     "direction": "arabic",
     "source": "trial",
     "presentation": "daily-series-v1"
+  },
+  "2026-12-05:english": {
+    "url": "https://www.youtube.com/shorts/-KUxgWlCHDY",
+    "published_at": "2026-12-05T17:56:20.860770+00:00",
+    "direction": "english",
+    "source": "trial",
+    "presentation": "daily-series-v1"
   }
 }
