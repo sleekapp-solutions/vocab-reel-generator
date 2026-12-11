@@ -164,5 +164,12 @@
     "direction": "arabic",
     "source": "trial",
     "presentation": "daily-series-v1"
+  },
+  "2026-12-10:english": {
+    "url": "https://www.youtube.com/shorts/MwLjZTvR_Vw",
+    "published_at": "2026-12-11T02:33:54.801655+00:00",
+    "direction": "english",
+    "source": "trial",
+    "presentation": "daily-series-v1"
   }
 }
