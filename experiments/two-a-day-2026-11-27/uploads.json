@@ -199,5 +199,12 @@
     "direction": "english",
     "source": "sheet",
     "presentation": "daily-series-v1"
+  },
+  "2026-12-12:arabic": {
+    "url": "https://www.youtube.com/shorts/HES_2909dpY",
+    "published_at": "2026-12-13T05:17:24.034427+00:00",
+    "direction": "arabic",
+    "source": "sheet",
+    "presentation": "daily-series-v1"
   }
 }
