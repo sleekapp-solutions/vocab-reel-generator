@@ -206,5 +206,12 @@
     "direction": "arabic",
     "source": "sheet",
     "presentation": "daily-series-v1"
+  },
+  "2026-12-13:english": {
+    "url": "https://www.youtube.com/shorts/Z28RjhxpTKE",
+    "published_at": "2026-12-14T00:49:38.542937+00:00",
+    "direction": "english",
+    "source": "sheet",
+    "presentation": "daily-series-v1"
   }
 }
