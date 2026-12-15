@@ -227,5 +227,12 @@
     "direction": "english",
     "source": "sheet",
     "presentation": "daily-series-v1"
+  },
+  "2026-12-15:arabic": {
+    "url": "https://www.youtube.com/shorts/z0fPSQsb7zg",
+    "published_at": "2026-12-15T10:54:19.892825+00:00",
+    "direction": "arabic",
+    "source": "sheet",
+    "presentation": "daily-series-v1"
   }
 }
