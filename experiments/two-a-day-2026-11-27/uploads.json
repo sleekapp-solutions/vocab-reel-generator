@@ -241,5 +241,12 @@
     "direction": "english",
     "source": "sheet",
     "presentation": "daily-series-v1"
+  },
+  "2026-12-16:english": {
+    "url": "https://www.youtube.com/shorts/UkSGCUQQzZY",
+    "published_at": "2026-12-16T19:26:05.043559+00:00",
+    "direction": "english",
+    "source": "sheet",
+    "presentation": "daily-series-v1"
   }
 }
