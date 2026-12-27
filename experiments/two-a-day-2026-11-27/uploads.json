@@ -395,5 +395,12 @@
     "direction": "arabic",
     "source": "sheet",
     "presentation": "daily-series-v1"
+  },
+  "2026-12-27:english": {
+    "url": "https://www.youtube.com/shorts/mRS4j6Fag8o",
+    "published_at": "2026-12-27T16:06:26.637574+00:00",
+    "direction": "english",
+    "source": "sheet",
+    "presentation": "daily-series-v1"
   }
 }
