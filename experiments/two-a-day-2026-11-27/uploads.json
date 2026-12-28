@@ -409,5 +409,12 @@
     "direction": "arabic",
     "source": "sheet",
     "presentation": "daily-series-v1"
+  },
+  "2026-12-28:english": {
+    "url": "https://www.youtube.com/shorts/Uxr-IsNIVI8",
+    "published_at": "2026-12-28T19:59:22.505274+00:00",
+    "direction": "english",
+    "source": "sheet",
+    "presentation": "daily-series-v1"
   }
 }
