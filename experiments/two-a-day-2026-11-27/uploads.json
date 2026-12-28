@@ -416,5 +416,12 @@
     "direction": "english",
     "source": "sheet",
     "presentation": "daily-series-v1"
+  },
+  "2026-12-28:arabic": {
+    "url": "https://www.youtube.com/shorts/Ccj458ide_s",
+    "published_at": "2026-12-28T23:27:13.194932+00:00",
+    "direction": "arabic",
+    "source": "sheet",
+    "presentation": "daily-series-v1"
   }
 }
