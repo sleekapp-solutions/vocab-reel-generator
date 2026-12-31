@@ -451,5 +451,12 @@
     "direction": "english",
     "source": "sheet",
     "presentation": "daily-series-v1"
+  },
+  "2026-12-31:arabic": {
+    "url": "https://www.youtube.com/shorts/LZfSQw5Ft_I",
+    "published_at": "2026-12-31T20:38:05.362348+00:00",
+    "direction": "arabic",
+    "source": "sheet",
+    "presentation": "daily-series-v1"
   }
 }
