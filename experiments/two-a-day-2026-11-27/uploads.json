@@ -444,5 +444,12 @@
     "direction": "english",
     "source": "sheet",
     "presentation": "daily-series-v1"
+  },
+  "2026-12-31:english": {
+    "url": "https://www.youtube.com/shorts/yhwH-s1q3rk",
+    "published_at": "2026-12-31T17:08:49.146457+00:00",
+    "direction": "english",
+    "source": "sheet",
+    "presentation": "daily-series-v1"
   }
 }
