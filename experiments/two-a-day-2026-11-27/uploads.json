@@ -465,5 +465,12 @@
     "direction": "english",
     "source": "sheet",
     "presentation": "daily-series-v1"
+  },
+  "2027-01-01:arabic": {
+    "url": "https://www.youtube.com/shorts/QrEFTaRLXQU",
+    "published_at": "2027-01-01T20:56:41.080392+00:00",
+    "direction": "arabic",
+    "source": "sheet",
+    "presentation": "daily-series-v1"
   }
 }
